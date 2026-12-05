@@ -256,9 +256,9 @@ if __name__ == "__main__":
     if os.path.exists("employee_heap.bin"):
         os.remove("employee_heap.bin")
         
-    q1 = "INSERT INTO Employee (id, name, salary) VALUES (1, 'Alice', 4500.5);"
-    q2 = "INSERT INTO Employee (id, name, salary) VALUES (2, 'Bob', 5200.0);"
-    q3 = "INSERT INTO Employee (id, name, salary) VALUES (3, 'Charlie', 3900.25);"
+    q1 = "INSERT INTO Employee (id, name, salary) VALUES (1, 'fares', 4500.5);"
+    q2 = "INSERT INTO Employee (id, name, salary) VALUES (2, 'ali', 5200.0);"
+    q3 = "INSERT INTO Employee (id, name, salary) VALUES (3, 'yassin', 3900.25);"
     
     execute_query(q1, schema)
     execute_query(q2, schema)
